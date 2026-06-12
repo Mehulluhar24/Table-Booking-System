@@ -44,6 +44,4 @@ The purpose of this project is to learn web development concepts such as PHP pro
 
 * User authentication and login system
 * Email confirmation for bookings
-* Real-time table availability
-* Online payment integration
-* Admin dashboard for booking management
+
