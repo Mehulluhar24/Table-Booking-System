@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <script>
+    function openPage(url) {
+      // Opens the page in a new tab or window
+      window.open(url, '_blank');
+    }
+  </script>
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <style>
+    /* 🌆 Overall Page Styling */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("https://media.cntraveler.com/photos/61e648e8abc79c35233fa599/1:1/w_640,c_limit/undefined") center/cover no-repeat;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* ✨ Moving Hotel Title */
+    marquee {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #ffd700;
+      background-color: rgba(0, 0, 0, 0.5);
+      width: 100%;
+      padding: 10px 0;
+      margin-bottom: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      border-bottom: 2px solid #ffd700;
+    }
+
+    /* 🧭 Header Navigation */
+    header {
+      width: 100%;
+      text-align: center;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 15px 0;
+      border-radius: 10px;
+      margin-bottom: 30px;
+    }
+
+    header a {
+      color: #ffd700;
+      text-decoration: none;
+      margin: 0 25px;
+      font-weight: bold;
+      font-size: 1.1rem;
+      transition: 0.3s;
+    }
+
+    header a:hover {
+      color: white;
+      text-shadow: 0 0 10px #ffd700;
+    }
+
+    /* 🍽️ Table / Chair Layout */
+    i.fas.fa-chair {
+      color: #ffd700;
+      font-size: 1.5rem;
+      margin-right: 10px;
+    }
+
+    input[type="radio"] {
+      transform: scale(1.3);
+      accent-color: #ffd700;
+      margin-bottom: 15px;
+      cursor: pointer;
+    }
+
+    body>i {
+      display: inline-block;
+      margin: 10px 0;
+    }
+
+    /* 📱 Footer Styling */
+    footer {
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.7);
+      color: #ddd;
+      text-align: center;
+      padding: 20px 10px;
+      border-top: 2px solid #ffd700;
+      margin-top: auto;
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      color: #ffd700;
+      margin: 0 10px;
+      font-size: 1.3rem;
+      transition: 0.3s;
+    }
+
+    footer a:hover {
+      color: white;
+      transform: scale(1.2);
+    }
+
+    footer h3 {
+      color: #ffd700;
+      margin-top: 10px;
+    }
+
+    /* 🌟 Make Layout Responsive */
+    @media (max-width: 768px) {
+      header a {
+        display: block;
+        margin: 10px 0;
+      }
+
+      footer {
+        font-size: 0.85rem;
+      }
+
+      marquee {
+        font-size: 1.5rem;
+      }
+
+    }
+
+    /* 
+  body {
+  background: url('https://media.cntraveler.com/photos/61e648e8abc79c35233fa599/1:1/w_640,c_limit/undefined') center/cover no-repeat;
+  color: rgb(92, 79, 79);
+  font-family: Arial, sans-serif;
+  text-align: center; */
+    /* } */
+
+    h2 {
+      margin-top: 20px;
+      color: #e9e8e6;
+    }
+
+    .table-container {
+      display: flex;
+      justify-content: center;
+      /* center horizontally */
+      align-items: center;
+      gap: 40px;
+      /* space between tables */
+      margin-top: 50px;
+    }
+
+    .table-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .table-item img {
+      width: 150px;
+      height: 150px;
+      border-radius: 10px;
+      border: 2px solid #92918b;
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+      margin-bottom: 10px;
+    }
+
+    input[type="radio"] {
+      accent-color: #8e8659;
+      transform: scale(1.3);
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body background="https://media.cntraveler.com/photos/61e648e8abc79c35233fa599/1:1/w_640,c_limit/undefined">
+
+  <marquee>LEE RESOURT</marquee>
+  <header>
+    <a href="hotel1.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About us</a>
+  </header>
+
+
+
+
+
+  <h2>If you want to Book the table then Doubleclick On Image</h2>
+
+  <div class="table-container">
+    <div class="table-item">
+      <img src="https://as1.ftcdn.net/v2/jpg/14/74/49/22/1000_F_1474492286_hkj8HyeNJvpWpEGXOaZFzYp9961oqk5U.webp"
+        alt="Table 1" ondblclick="openPage('http://localhost/Phpprog/hotel%20project/hotel.php')">
+    </div>
+    <div class="table-item">
+      <img src="https://as1.ftcdn.net/v2/jpg/14/74/49/22/1000_F_1474492286_hkj8HyeNJvpWpEGXOaZFzYp9961oqk5U.webp"
+        alt="Table 2" ondblclick="openPage('http://localhost/Phpprog/hotel%20project/hotel.php')">
+      
+    </div>
+    <div class="table-item">
+      <img src="https://as1.ftcdn.net/v2/jpg/14/74/49/22/1000_F_1474492286_hkj8HyeNJvpWpEGXOaZFzYp9961oqk5U.webp"
+        alt="Table 3" ondblclick="openPage('http://localhost/Phpprog/hotel%20project/hotel.php')">
+    </div>
+    <div class="table-item">
+      <img src="https://as1.ftcdn.net/v2/jpg/14/74/49/22/1000_F_1474492286_hkj8HyeNJvpWpEGXOaZFzYp9961oqk5U.webp"
+        alt="Table 4" ondblclick="openPage('http://localhost/Phpprog/hotel%20project/hotel.php')">
+    </div>
+    <div class="table-item">
+      <img src="https://as1.ftcdn.net/v2/jpg/14/74/49/22/1000_F_1474492286_hkj8HyeNJvpWpEGXOaZFzYp9961oqk5U.webp"
+        alt="Table 5" ondblclick="openPage('http://localhost/Phpprog/hotel%20project/hotel.php')">
+    </div>
+  </div>
+
+
+
+  <!-- <br>
+  <br>
+  <h3>If you want to Book the table then Doubleclick On RadioButton</h3><br>
+
+  <img src="https://as1.ftcdn.net/v2/jpg/14/74/49/22/1000_F_1474492286_hkj8HyeNJvpWpEGXOaZFzYp9961oqk5U.webp"
+    height="100px" width="100px">
+  <input type="radio" ondblclick="openPage('http://localhost/Phpprog/hotel%20project/hotel.php')" name="tableno"
+    value="1">
+
+  <img src="https://as1.ftcdn.net/v2/jpg/14/74/49/22/1000_F_1474492286_hkj8HyeNJvpWpEGXOaZFzYp9961oqk5U.webp"
+    height="100px" width="100px">
+  <input type="radio" ondblclick="openPage('http://localhost/Phpprog/hotel%20project/hotel.php')" name="tableno"
+    value="2"><br>
+
+  <img src="https://as1.ftcdn.net/v2/jpg/14/74/49/22/1000_F_1474492286_hkj8HyeNJvpWpEGXOaZFzYp9961oqk5U.webp"
+    height="100px" width="100px">
+  <input type="radio" ondblclick="openPage('http://localhost/Phpprog/hotel%20project/hotel.php')" name="tableno"
+    value="3"><br>
+
+  <img src="https://as1.ftcdn.net/v2/jpg/14/74/49/22/1000_F_1474492286_hkj8HyeNJvpWpEGXOaZFzYp9961oqk5U.webp"
+    height="100px" width="100px">
+  <input type="radio" ondblclick="openPage('http://localhost/Phpprog/hotel%20project/hotel.php')" name="tableno"
+    value="4"><br>
+
+  <img src="https://as1.ftcdn.net/v2/jpg/14/74/49/22/1000_F_1474492286_hkj8HyeNJvpWpEGXOaZFzYp9961oqk5U.webp"
+    height="100px" width="100px">
+  <input type="radio" ondblclick="openPage('http://localhost/Phpprog/hotel%20project/hotel.php')" name="tableno"
+    value="5"><br>
+ -->
+
+  <br>
+  <br>
+
+  <footer>
+    <p>Follow us:</p>
+    <a href="https://www.instagram.com/hiramotihotel" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.facebook.com/hiramotihotel" target="_blank"><i class="fab fa-facebook"></i></a>
+    <a href="https://www.twitter.com/hiramotihotel" target="_blank"><i class="fab fa-twitter"></i></a>
+    <p>© 2025 Hiramoti Hotel | Designed with ❤️ for our guests</p>
+
+
+    <h3>Thank you for dining with us!</h3>
+    <p>Visit again soon and experience the flavors of India and beyond.</p>
+    <p>📍 123 Food Street, Downtown City | 📞 +1 234 567 8900</p>
+    <p>© 2025 Hiramoti Hotel. All rights reserved.</p>
+  </footer>
+
+
+
+</body>
+
+</html>

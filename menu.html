@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* 🌆 General Page Styling */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            color: white;
+            background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+                url("https://media.cntraveler.com/photos/61e648e8abc79c35233fa599/1:1/w_640,c_limit/undefined") center/cover fixed no-repeat;
+            text-align: center;
+        }
+
+        /* ✨ Moving Header */
+        marquee {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #f4c542;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 12px;
+            border-bottom: 2px solid #f4c542;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+        }
+
+        /* 🧭 Navigation Header */
+        header {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px 0;
+            border-bottom: 2px solid rgba(255, 215, 0, 0.4);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(6px);
+        }
+
+        header a {
+            color: #f4c542;
+            text-decoration: none;
+            margin: 0 25px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        header a:hover {
+            color: white;
+            text-shadow: 0 0 10px #f4c542;
+        }
+
+        /* 🍽️ Menu Sections */
+        details {
+            background: rgba(255, 255, 255, 0.1);
+            width: 80%;
+            margin: 20px auto;
+            border-radius: 10px;
+            padding: 10px 20px;
+            text-align: left;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+
+        details[open] {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: #f4c542;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+        }
+
+        summary {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #f4c542;
+            cursor: pointer;
+            padding: 8px 0;
+            transition: color 0.3s;
+            list-style: none;
+        }
+
+        summary:hover {
+            color: white;
+        }
+
+        ul {
+            list-style: square inside;
+            margin-left: 20px;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        /* 🌄 Image Scroll Section */
+        .image-scroll-horizontal {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            white-space: nowrap;
+            padding: 20px;
+            scroll-behavior: smooth;
+            border-top: 2px solid rgba(255, 215, 0, 0.3);
+            border-bottom: 2px solid rgba(255, 215, 0, 0.3);
+        }
+
+        .image-scroll-horizontal::-webkit-scrollbar {
+            height: 10px;
+        }
+
+        .image-scroll-horizontal::-webkit-scrollbar-thumb {
+            background: #f4c542;
+            border-radius: 5px;
+        }
+
+        .image-scroll-horizontal img {
+            height: 250px;
+            border-radius: 12px;
+            flex-shrink: 0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .image-scroll-horizontal img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #f4c542;
+        }
+
+        /* 📱 Footer Section */
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: #ddd;
+            text-align: center;
+            padding: 30px 10px;
+            border-top: 2px solid #f4c542;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: #f4c542;
+            margin: 0 10px;
+            font-size: 1.4rem;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: white;
+            transform: scale(1.2);
+        }
+
+        footer h3 {
+            color: #f4c542;
+            margin-top: 15px;
+        }
+
+        footer p {
+            margin: 8px 0;
+        }
+
+        /* 🌟 Responsive Design */
+        @media (max-width: 768px) {
+            header a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            details {
+                width: 90%;
+            }
+
+            summary {
+                font-size: 1.2rem;
+            }
+
+            .image-scroll-horizontal img {
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+
+<body background="https://media.cntraveler.com/photos/61e648e8abc79c35233fa599/1:1/w_640,c_limit/undefined">
+    <marquee>LEE RESOURT</marquee>
+    <header>
+        <a href="hotel1.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About us</a>
+    </header>
+    <br>
+    <details open>
+        <summary>Indian</summary>
+        <ul>
+            <li>Paneer Tikka Skewers</li>
+            <li>Chicken Malai Tikka</li>
+            <li>Vegetable Samosas with Mint Chutney</li>
+            <li>Aloo Chaat with Tamarind Glaze</li>
+            <li>Tandoori Prawns</li>
+        </ul>
+
+    </details>
+
+    <br>
+    <details>
+        <summary>Chinese</summary>
+
+        <ul>
+            <li>Crispy Spring Rolls (Veg / Chicken)</li>
+            <li>Chicken Lollipop with Schezwan Dip</li>
+            <li>Vegetable Hakka Rolls</li>
+            <li>Prawn Toast</li>
+            <li>Dim Sum Platter (Chicken, Prawn, Veg options)</li>
+        </ul>
+
+    </details>
+
+    <br>
+    <details>
+        <summary>Drinks</summary>
+
+        <ul>
+            <li>Virgin Mojito</li>
+            <li>Iced Latte</li>
+            <li>Cold Brew Coffee</li>
+            <li>Strawberry Lemonade</li>
+            <li>Mango Smoothie</li>
+        </ul>
+
+    </details>
+
+
+
+    <div class="image-scroll-horizontal">
+        <img src="https://media.cntraveler.com/photos/61e648e8abc79c35233fa599/1:1/w_640,c_limit/undefined">
+        <img src="https://cdn.pixabay.com/photo/2023/03/29/10/27/hotel-7885138_640.jpg">
+        <img
+            src="https://media.istockphoto.com/id/1467742991/photo/tourist-resort-at-sunset.jpg?s=612x612&w=0&k=20&c=xROsYFdlXHyphRpgL4_rHwfY36VgSpCaMQU5qjYOvmM=">
+        <img
+            src="https://media.istockphoto.com/id/183238251/photo/midsize-luxury-hotel.jpg?s=612x612&w=0&k=20&c=kmM2H9BeZ4JNEzy3kcr7I1QOqZkB-2qUtbsaNCG2kPI=">
+        <img src="https://images.pexels.com/photos/70441/pexels-photo-70441.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500">
+    </div>
+    <br>
+    <br>
+
+
+    <footer>
+        <p>Follow us:</p>
+        <a href="https://www.instagram.com/hiramotihotel" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/hiramotihotel" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.twitter.com/hiramotihotel" target="_blank"><i class="fab fa-twitter"></i></a>
+        <p>© 2025 Hiramoti Hotel | Designed with ❤️ for our guests</p>
+
+
+        <h3>Thank you for dining with us!</h3>
+        <p>Visit again soon and experience the flavors of India and beyond.</p>
+        <p>📍 123 Food Street, Downtown City | 📞 +1 234 567 8900</p>
+        <p>© 2025 Hiramoti Hotel. All rights reserved.</p>
+    </footer>
+
+
+</body>
+
+</html>

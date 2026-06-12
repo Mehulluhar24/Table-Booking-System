@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 🌆 General Page Style */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            color: white;
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+                url("https://media.cntraveler.com/photos/61e648e8abc79c35233fa599/1:1/w_640,c_limit/undefined") center/cover fixed no-repeat;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ✨ Moving Title */
+        marquee {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #f4c542;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-bottom: 2px solid #f4c542;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+        }
+
+        /* 🧭 Navigation Bar */
+        header {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px 0;
+            border-bottom: 2px solid rgba(255, 215, 0, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(6px);
+        }
+
+        header a {
+            color: #f4c542;
+            text-decoration: none;
+            margin: 0 25px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        header a:hover {
+            color: white;
+            text-shadow: 0 0 10px #f4c542;
+        }
+
+        /* 🍽️ About Section */
+        .about-section {
+            background: rgba(255, 255, 255, 0.1);
+            width: 70%;
+            margin: 50px auto;
+            padding: 30px 40px;
+            border-radius: 10px;
+            line-height: 1.8;
+            font-size: 1.1rem;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            text-align: left;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+            transition: 0.3s ease;
+        }
+
+        .about-section:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .about-section b {
+            color: #f4c542;
+            font-size: 1.2rem;
+        }
+
+        .about-section i {
+            color: #f0f0f0;
+            font-style: italic;
+        }
+
+        /* 📱 Footer */
+        footer {
+            background: rgba(0, 0, 0, 0.85);
+            color: #ddd;
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 2px solid #f4c542;
+            margin-top: auto;
+        }
+
+        footer a {
+            color: #f4c542;
+            margin: 0 10px;
+            font-size: 1.4rem;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: white;
+            transform: scale(1.2);
+        }
+
+        footer h3 {
+            color: #f4c542;
+            margin-top: 15px;
+        }
+
+        footer p {
+            margin: 8px 0;
+        }
+
+        /* 🌟 Responsive Design */
+        @media (max-width: 768px) {
+            header a {
+                display: block;
+                margin: 8px 0;
+            }
+
+            .about-section {
+                width: 85%;
+                padding: 20px;
+            }
+
+            marquee {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body background="https://media.cntraveler.com/photos/61e648e8abc79c35233fa599/1:1/w_640,c_limit/undefined">
+    <marquee>LEE RESOURT</marquee>
+    <header>
+        <a href="hotel1.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About us</a>
+    </header>
+    <br>
+
+    <b>Warm & Welcoming (for a casual café or family restaurant):
+    </b> <br>
+    <br>
+    <i>At [Restaurant Name], we believe food tastes best when it brings people together.
+        Our menu is crafted with love, using fresh, locally sourced ingredients and timeless family recipes. Whether
+        you’re here for a cozy meal, a cup of coffee, or a celebration with friends, we’re proud to serve you dishes
+        made with passion and care.<br>
+    </i><br>
+    <br>
+
+    <br>
+    <br>
+    <b>Elegant & Sophisticated (for fine dining or upscale restaurant):</b><br>
+    <br>
+    <i>Welcome to [Restaurant Name], where culinary artistry meets exceptional hospitality.
+        Our chefs combine classic techniques with modern creativity to deliver a dining experience that delights every
+        sense. From thoughtfully curated ingredients to a warm, elegant ambiance, every detail is designed to make your
+        visit unforgettable.</i><br>
+    <br>
+    <br>
+    <footer>
+        <p>Follow us:</p>
+        <a href="https://www.instagram.com/hiramotihotel" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/hiramotihotel" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.twitter.com/hiramotihotel" target="_blank"><i class="fab fa-twitter"></i></a>
+        <p>© 2025 Hiramoti Hotel | Designed with ❤️ for our guests</p>
+
+
+        <h3>Thank you for dining with us!</h3>
+        <p>Visit again soon and experience the flavors of India and beyond.</p>
+        <p>📍 123 Food Street, Downtown City | 📞 +1 234 567 8900</p>
+        <p>© 2025 Hiramoti Hotel. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

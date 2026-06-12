@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* 🌆 Overall Page Style */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            color: white;
+            background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+                url("https://media.cntraveler.com/photos/61e648e8abc79c35233fa599/1:1/w_640,c_limit/undefined") center/cover fixed no-repeat;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ✨ Moving Title */
+        marquee {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #f4c542;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-bottom: 2px solid #f4c542;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+        }
+
+        /* 🧭 Header Navigation */
+        header {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px 0;
+            border-bottom: 2px solid rgba(255, 215, 0, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(6px);
+        }
+
+        header a {
+            color: #f4c542;
+            text-decoration: none;
+            margin: 0 25px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        header a:hover {
+            color: white;
+            text-shadow: 0 0 10px #f4c542;
+        }
+
+        /* 📞 Contact Information */
+        h3 {
+            color: #f4c542;
+            margin-top: 25px;
+        }
+
+        .contact-info {
+            background: rgba(255, 255, 255, 0.1);
+            width: 60%;
+            margin: 50px auto;
+            padding: 25px 30px;
+            border-radius: 10px;
+            line-height: 2;
+            font-size: 1.1rem;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            text-align: left;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .contact-info:hover {
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+            transform: translateY(-5px);
+        }
+
+        .contact-info span {
+            color: #f4c542;
+            font-weight: 600;
+        }
+
+        /* 📱 Footer */
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: #ddd;
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 2px solid #f4c542;
+            margin-top: auto;
+        }
+
+        footer a {
+            color: #f4c542;
+            margin: 0 10px;
+            font-size: 1.4rem;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: white;
+            transform: scale(1.2);
+        }
+
+        footer h3 {
+            color: #f4c542;
+            margin-top: 15px;
+        }
+
+        footer p {
+            margin: 8px 0;
+        }
+
+        /* 🌟 Responsive Design */
+        @media (max-width: 768px) {
+            header a {
+                display: block;
+                margin: 8px 0;
+            }
+
+            .contact-info {
+                width: 85%;
+                padding: 20px;
+            }
+
+            marquee {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body background="https://media.cntraveler.com/photos/61e648e8abc79c35233fa599/1:1/w_640,c_limit/undefined">
+
+    <marquee>LEE RESOURT</marquee>
+    <header>
+        <a href="hotel1.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About us</a>
+    </header>
+
+    <br>
+    <div class="contact-info">
+        <p>📍 <span>Address:</span> 123 Food Street, Downtown City</p>
+        <p>📞 <span>Phone:</span> +1 234 567 8900</p>
+        <p>📧 <span>Email:</span> hello@yourrestaurant.com</p>
+        <p>🌐 <span>Website:</span> www.yourrestaurant.com</p>
+        <p>📱 <span>Follow us:</span></p>
+        <p>Instagram: @yourrestaurant</p>
+        <p>Facebook: facebook.com/yourrestaurant</p>
+
+        <h3>🕒 Opening Hours:</h3>
+        <p>Mon–Fri: 10:00 AM – 10:00 PM</p>
+        <p>Sat–Sun: 9:00 AM – 11:00 PM</p>
+    </div>
+
+
+    <footer>
+        <p>Follow us:</p>
+        <a href="https://www.instagram.com/hiramotihotel" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/hiramotihotel" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.twitter.com/hiramotihotel" target="_blank"><i class="fab fa-twitter"></i></a>
+        <p>© 2025 Hiramoti Hotel | Designed with ❤️ for our guests</p>
+
+
+        <h3>Thank you for dining with us!</h3>
+        <p>Visit again soon and experience the flavors of India and beyond.</p>
+        <p>📍 123 Food Street, Downtown City | 📞 +1 234 567 8900</p>
+        <p>© 2025 Hiramoti Hotel. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
